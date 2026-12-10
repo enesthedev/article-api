@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>Article API logo</title>
+  <rect width="256" height="256" rx="56" fill="#3B5BDB"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M92 52H164A40 40 0 0 1 204 92V164A40 40 0 0 1 164 204H92A40 40 0 0 1 52 164V92A40 40 0 0 1 92 52ZM96 72A24 24 0 0 0 72 96V160A24 24 0 0 0 96 184H160A24 24 0 0 0 184 160V96A24 24 0 0 0 160 72Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M104 94H152A10 10 0 0 1 162 104V152A10 10 0 0 1 152 162H104A10 10 0 0 1 94 152V104A10 10 0 0 1 104 94ZM110 110V122H146V110ZM110 134V146H134V134Z"/>
+</svg>
